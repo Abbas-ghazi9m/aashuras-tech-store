@@ -62,7 +62,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 MOHAMMAD ABBAS- ABBASUMMAH01@GMAIL.COM
 
-Project Link: [https://github.com/Aashura-bot/aashuras-tech-store](https://github.com/Aashura-bot/aashuras-tech-store)
+Project Link: [https://github.com/Abbas-ghazi9m/aashuras-tech-store](https://github.com/Abbas-ghazi9m/aashuras-tech-store)
 
 
-click here to see live review of project!!! [https://aashura-bot.github.io/aashuras-tech-store/]
+click here to see live review of project!!! [https://Abbas-ghazi9m.github.io/aashuras-tech-store/]
